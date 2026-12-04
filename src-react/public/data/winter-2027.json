@@ -246,7 +246,7 @@
   ],
   "Sessions": [
     {
-      "Id": "5e4952d8-4837-4d92-af8d-4dc9ce24316d",
+      "Id": "97907d15-b685-4761-9858-815a1ea4dbaa",
       "Title": "Registration and Welcome",
       "Description": null,
       "StartsAt": "2027-01-22T08:30:00",
@@ -275,7 +275,7 @@
     {
       "Id": "mastering-aspire-in-the-agentic-engineering-era",
       "Title": "Mastering Aspire in the Agentic Engineering Era",
-      "Description": "Aspire provides a powerful model for orchestrating distributed applications in local development, but its real strength lies in how it enables faster, more automated ways of building software.\r\n\r\nIn this full-day hands-on workshop, you\u2019ll learn how to design, build, and evolve Aspire-based systems using practical patterns from real-world development. Starting with the fundamentals, you\u2019ll incrementally expand an application with integrations, orchestration patterns, and testing strategies.\r\n\r\nThroughout the day, we connect these concepts to agentic engineering, showing how Aspire\u2019s CLI and MCP server enable automation, rapid iteration.\r\n\r\nBring your laptop\u2014this is a fully hands-on workshop. You\u2019ll work on a running sample application, continuously extending it with new capabilities and validating your changes along the way.\r\n\r\nYou will:\r\n- Build and run a distributed application with Aspire\r\n- Add and configure infrastructure such as databases and messaging\r\n- Apply orchestration patterns for reliable startup and execution\r\n- Extend the AppHost with custom \r\n- Test your application using integration tests\r\n- Use the Aspire CLI and MCP server to speed up development workflows\r\n\r\nBy the end of the day, you\u2019ll understand not just how Aspire works, but how to use it effectively in a high-speed, automation-first development environment.",
+      "Description": "Aspire provides a powerful model for orchestrating distributed applications in local development, but its real strength lies in how it enables faster, more automated ways of building software.\r\n\r\nIn this hands-on workshop, you\u2019ll learn how to design, build, and evolve Aspire-based systems using practical patterns from real-world development. Starting with the fundamentals, you\u2019ll incrementally expand an application with integrations, orchestration patterns, and testing strategies.\r\n\r\nThroughout the day, we connect these concepts to agentic engineering, showing how Aspire\u2019s CLI and MCP server enable automation, rapid iteration.\r\n\r\nBring your laptop\u2014this is a fully hands-on workshop. You\u2019ll work on a running sample application, continuously extending it with new capabilities and validating your changes along the way.\r\n\r\nYou will:\r\n- Build and run a distributed application with Aspire\r\n- Add and configure infrastructure such as databases and messaging\r\n- Apply orchestration patterns for reliable startup and execution\r\n- Extend the AppHost with custom \r\n- Test your application using integration tests\r\n- Use the Aspire CLI and MCP server to speed up development workflows\r\n\r\nBy the end of the day, you\u2019ll understand not just how Aspire works, but how to use it effectively in a high-speed, automation-first development environment.",
       "StartsAt": "2027-01-22T09:00:00",
       "EndsAt": "2027-01-22T12:00:00",
       "IsServiceSession": false,
@@ -302,7 +302,7 @@
       "Room": "Room 3"
     },
     {
-      "Id": "2b87cb97-9751-4b1d-873c-c9bf803ab7df",
+      "Id": "e5c0a61b-29a5-4f9d-8baf-12da1f0aa9ca",
       "Title": "Lunch",
       "Description": null,
       "StartsAt": "2027-01-22T12:00:00",
@@ -343,7 +343,7 @@
       "Room": "Room 3"
     },
     {
-      "Id": "8807f8b7-46e3-426a-8f38-40c16824757c",
+      "Id": "346b5e4a-794d-409c-b287-b53cdc33ecd7",
       "Title": "Registration and Welcome",
       "Description": null,
       "StartsAt": "2027-01-23T08:30:00",
@@ -425,7 +425,7 @@
       "Room": "Room 3"
     },
     {
-      "Id": "8329b766-0312-4ffc-a7de-8481f5066a88",
+      "Id": "adac3fa3-84c5-472a-82e6-acb546c6bbc7",
       "Title": "Coffee Break",
       "Description": null,
       "StartsAt": "2027-01-23T11:05:00",
@@ -479,7 +479,7 @@
       "Room": "Room 3"
     },
     {
-      "Id": "85119b8f-f3c1-4011-a3ef-08e7537e6420",
+      "Id": "b17d780c-2073-40cc-aa7a-60134e7bcfb0",
       "Title": "Lunch",
       "Description": null,
       "StartsAt": "2027-01-23T12:15:00",
@@ -535,7 +535,7 @@
       "Room": "Room 3"
     },
     {
-      "Id": "f49ed14e-b9a4-4515-a5c3-4d6bf6ce598f",
+      "Id": "93d8b0f1-7a71-450e-b3d8-f6b7b7ad7e6c",
       "Title": "Break",
       "Description": null,
       "StartsAt": "2027-01-23T13:50:00",
@@ -575,7 +575,7 @@
       "Room": "Room 2"
     },
     {
-      "Id": "8945433d-5c1c-4eb2-83b2-aa848437df47",
+      "Id": "ec6d98f6-a543-4b98-aa6b-17c00ec26731",
       "Title": "LEGO Raffle",
       "Description": null,
       "StartsAt": "2027-01-23T15:00:00",
