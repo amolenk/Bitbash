@@ -48,6 +48,19 @@ export type StubCouponResponse =
     | { mode: "error"; status: number; code?: string; detail?: string };
 
 export const admittoStub = {
+    async getTicketActions(): Promise<{ registrationId: string; action: string }[]> {
+        const res = await fetch(`${stubBaseURL}/__control__/ticket-actions`);
+        return await res.json();
+    },
+
+    async setReconfirmResponse(response: StubMutationResponse): Promise<void> {
+        await fetch(`${stubBaseURL}/__control__/reconfirm-response`, {
+            method: "PUT",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(response),
+        });
+    },
+
     async reset(): Promise<void> {
         await fetch(`${stubBaseURL}/__control__/reset`, { method: "POST" });
     },

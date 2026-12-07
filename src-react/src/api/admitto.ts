@@ -263,7 +263,9 @@ export async function cancel(registrationId: string) {
 }
 
 export async function reconfirm(registrationId: string) {
-    await resendTicketEmail(registrationId);
+    await request<void>(`/api/tickets/registration/${encodeURIComponent(registrationId)}/reconfirm`, {
+        method: "POST"
+    });
 }
 
 export async function resendTicketEmail(registrationId: string) {

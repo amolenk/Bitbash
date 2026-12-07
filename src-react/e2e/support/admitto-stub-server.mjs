@@ -31,6 +31,8 @@ let state = {
     // reset, so a test can assert a mixed confirmed/waitlist submission
     // produced exactly one request rather than two separate ones.
     registerRequestCount: 0,
+    ticketActions: [],
+    reconfirmResponse: { mode: "success" },
     // The registration returned by GET /registrations/:id for the edit flow.
     // null means "not found" (404), mirroring a stale/unknown edit link.
     registration: null,
@@ -54,6 +56,8 @@ function resetState() {
         registerResponse: { mode: "success" },
         lastRegisterRequest: null,
         registerRequestCount: 0,
+        ticketActions: [],
+        reconfirmResponse: { mode: "success" },
         registration: null,
         updateResponse: { mode: "success" },
         lastUpdateRequest: null,
@@ -156,6 +160,28 @@ const server = createServer(async (req, res) => {
         }
 
         // Real Admitto-shaped endpoints, e.g. /api/events/:slug/ticket-types
+        if (url.pathname === "/__control__/ticket-actions" && req.method === "GET") {
+            return sendJson(res, 200, state.ticketActions);
+        }
+
+        if (url.pathname === "/__control__/reconfirm-response" && req.method === "PUT") {
+            state.reconfirmResponse = await readJsonBody(req) || { mode: "success" };
+            return sendJson(res, 204, undefined);
+        }
+
+        const ticketActionMatch = url.pathname.match(/^\/api\/events\/[^/]+\/registrations\/([^/]+)\/(reconfirm|ticket-email\/resend)$/);
+        if (ticketActionMatch && req.method === "POST") {
+            state.ticketActions.push({ registrationId: decodeURIComponent(ticketActionMatch[1]), action: ticketActionMatch[2] });
+            const outcome = ticketActionMatch[2] === "reconfirm" ? state.reconfirmResponse : { mode: "success" };
+            if (outcome.mode === "success") {
+                return sendJson(res, 204, undefined);
+            }
+            return sendJson(res, outcome.status || 400, {
+                detail: outcome.detail || "Request rejected.",
+                code: outcome.code,
+            });
+        }
+
         const ticketTypesMatch = url.pathname.match(/^\/api\/events\/[^/]+\/ticket-types$/);
         if (ticketTypesMatch && req.method === "GET") {
             return sendJson(res, 200, state.ticketTypes);
